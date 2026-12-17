@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chaosmod",
+  "version": "${version}",
+  "name": "Chaos Mod",
+  "description": "Exploding villagers, laughing goats and a rainbow singing chicken.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.chaosmod.ChaosMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

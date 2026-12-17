@@ -1,0 +1,89 @@
+{
+  "goat_laugh": {
+    "sounds": [
+      {
+        "name": "chaosmod:goat_laugh"
+      }
+    ]
+  },
+  "chicken_song_1": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_1",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_2": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_2",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_3": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_3",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_4": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_4",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_5": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_5",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_6": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_6",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_7": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_7",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_8": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_8",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_9": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_9",
+        "stream": true
+      }
+    ]
+  },
+  "chicken_song_10": {
+    "sounds": [
+      {
+        "name": "chaosmod:chicken_song_10",
+        "stream": true
+      }
+    ]
+  }
+}
